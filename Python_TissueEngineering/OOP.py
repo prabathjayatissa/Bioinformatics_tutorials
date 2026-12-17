@@ -89,3 +89,12 @@ print(create_and_get_sounds() == get_animal_sounds([Dog("Fido"), Cat("Luna"), Co
 print(create_and_get_sounds() == create_and_get_sounds())
 print(create_and_get_sounds() is create_and_get_sounds())
 print(get_animal_sounds([Dog("Fido"), Cat("Luna"), Cow("Spot")]) == get_animal_sounds([Dog("Fido"), Cat("Luna"), Cow("Spot")]))
+
+"""
+print(create_and_get_sounds())
+print(get_animal_sounds([Dog("Fido"), Cat("Luna"), Cow("Spot")]))
+print(create_and_get_sounds() == get_animal_sounds([Dog("Fido"), Cat("Luna"), Cow("Spot")]))
+print(create_and_get_sounds() == create_and_get_sounds())
+print(create_and_get_sounds() is create_and_get_sounds())
+print(get_animal_sounds([Dog("Fido"), Cat("Luna"), Cow("Spot")]) == get_animal_sounds([Dog("Fido"), Cat("Luna"), Cow("Spot")]))
+"""
